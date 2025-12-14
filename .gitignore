@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+Labs-8/
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.db
+*.opendb
+*.vcxproj.user
+*.sln.docstates
+*.suo
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+ipch/
+*.ipch
+*.res
+
+# Исключить пользовательские настройки проектов
+*.user
+
+# Исключить папку пакетов NuGet (если есть)
+packages/
+
+# Исключать все .exe и .dll
+*.exe
+*.dll
+*.lib
